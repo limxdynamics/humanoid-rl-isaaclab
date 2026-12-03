@@ -13,6 +13,7 @@
   <a href="https://github.com/isaac-sim/IsaacLab/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Isaac%20Lab-2.0.0-76b900" alt="Isaac Lab 2.0.0"></a>
   <img src="https://img.shields.io/badge/Isaac%20Sim-4.5.0-76b900" alt="Isaac Sim 4.5.0">
   <img src="https://img.shields.io/badge/PyTorch-2.5.1-ee4c2c" alt="PyTorch 2.5.1">
+  <a href="https://huggingface.co/spaces/limxdynamics/oli-teleop"><img src="https://img.shields.io/badge/Try%20in%20browser-Oli%20Teleop-FF9D00?logo=huggingface&logoColor=white" alt="Try in browser: Oli Teleop"></a>
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
 </p>
 <p align="center"><sub>For partnership and procurement inquiries, contact <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
